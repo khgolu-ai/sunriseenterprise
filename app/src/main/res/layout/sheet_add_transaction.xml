@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Entry"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1A1A1A"
+            android:layout_marginBottom="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <Button android:id="@+id/btnMaterial"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Material"
+                android:layout_marginEnd="4dp"
+                android:backgroundTint="#1565C0" android:textColor="#FFFFFF"/>
+
+            <Button android:id="@+id/btnLabour"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Labour"
+                android:layout_marginEnd="4dp"
+                android:backgroundTint="#2E7D32" android:textColor="#FFFFFF"/>
+
+            <Button android:id="@+id/btnOther"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Other"
+                android:backgroundTint="#6A1B9A" android:textColor="#FFFFFF"/>
+
+        </LinearLayout>
+
+        <EditText android:id="@+id/etAmount"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Amount ₹" android:inputType="numberDecimal"
+            android:padding="12dp" android:background="#F5F5F5"
+            android:layout_marginBottom="8dp" android:visibility="gone"/>
+
+        <EditText android:id="@+id/etItem"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Item (Paint, Cement, Iron...)"
+            android:padding="12dp" android:background="#F5F5F5"
+            android:layout_marginBottom="8dp" android:visibility="gone"/>
+
+        <EditText android:id="@+id/etEmployerName"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Employer name"
+            android:padding="12dp" android:background="#F5F5F5"
+            android:layout_marginBottom="8dp" android:visibility="gone"/>
+
+        <EditText android:id="@+id/etSiteId"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Site ID"
+            android:padding="12dp" android:background="#F5F5F5"
+            android:layout_marginBottom="8dp" android:visibility="gone"/>
+
+        <EditText android:id="@+id/etDescription"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Description (optional)"
+            android:padding="12dp" android:background="#F5F5F5"
+            android:layout_marginBottom="16dp" android:visibility="gone"/>
+
+        <Button android:id="@+id/btnSubmit"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Save Entry"
+            android:backgroundTint="#E65100" android:textColor="#FFFFFF"
+            android:padding="14dp" android:visibility="gone"/>
+
+    </LinearLayout>
+</ScrollView>
